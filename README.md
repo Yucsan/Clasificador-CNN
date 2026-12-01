@@ -1,5 +1,7 @@
 # ✋ Clasificador de dedos con una CNN desde cero
 
+[English version](README.en.md)
+
 Red convolucional que reconoce cuántos dedos (0–5) muestra una mano. Entrenada desde cero con Keras, con solo **34.192 parámetros**.
 
 **Resultado: 99,72 % de accuracy en validación** (718 de 720 imágenes). Los dos únicos errores confunden 5 dedos con 4.
